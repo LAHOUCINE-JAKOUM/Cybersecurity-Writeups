@@ -7,6 +7,7 @@ This repository documents my hands-on cybersecurity labs and SOC simulations.
 ## 📂 Available Writeups
 
 - 🔥 [Brute Force Attack Detection – SOC Simulation](./brute-force-detection-soc.md)
+- 🛡️ [AI Phishing Detection](./ai-phishing-detection.md)
 
 ---
 
