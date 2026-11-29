@@ -1,23 +1,28 @@
-# 🛡 Cybersecurity Writeups
+# Cybersecurity Writeups
 
-This repository documents my hands-on cybersecurity labs and SOC simulations.
+This repository contains short lab notes and writeups. It is documentation,
+not a collection of security tools.
 
----
+## Scope
 
-## 📂 Available Writeups
+The notes cover a brute-force SOC simulation and a phishing-detection exercise.
 
-- 🔥 [Brute Force Attack Detection – SOC Simulation](./brute-force-detection-soc.md)
-- 🛡️ [AI Phishing Detection](./ai-phishing-detection.md)
+## Requirements
 
----
+No software dependencies are required. Markdown is sufficient.
 
-## 🎯 Focus Areas
+## Run
 
-- Log Analysis  
-- Threat Detection  
-- SOC Simulation  
-- Security Automation  
+Open the Markdown files directly on GitHub or in a local Markdown viewer.
 
----
+- [Brute Force Attack Detection - SOC Simulation](./brute-force-detection-soc.md)
+- [AI Phishing Detection](./ai-phishing-detection.md)
 
-I continuously build and document practical cybersecurity projects to strengthen my skills as a future SOC / Cybersecurity Analyst.
+## Tests
+
+No automated tests apply to these lab notes.
+
+## Limitations
+
+The notes describe learning exercises. They do not prove operational security
+skills or validate the effectiveness of the tools mentioned.
